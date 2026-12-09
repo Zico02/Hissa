@@ -1,0 +1,9 @@
+{
+  "name": "Hissa",
+  "short_name": "Hissa",
+  "start_url": "/today",
+  "display": "standalone",
+  "background_color": "#faf6ef",
+  "theme_color": "#1f6f6b",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
